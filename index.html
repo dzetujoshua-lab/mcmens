@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liquinda Sesinam Macmens Metwoda - Precision Welding & Fabrication</title>
+    <meta
+      name="description"
+      content="Portfolio of Liquinda Sesinam Macmens Metwoda, AWS-certified Precision Welding and Fabrication student at the Design and Technology Institute (DTI)."
+    />
+    <meta name="theme-color" content="#121212" />
+    <meta property="og:title" content="Liquinda Sesinam Metwoda - Precision Welding & Fabrication" />
+    <meta
+      property="og:description"
+      content="AWS-certified Precision Welding and Fabrication student. Craftsmanship. Precision. Safety."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header" id="site-header">
+      <nav class="container nav">
+        <a class="brand" href="#home" aria-label="Go to home">
+          <span class="brand-mark" aria-hidden="true">LM</span>
+          <span>L.<span>M</span>. Metwoda</span>
+        </a>
+        <ul class="desktop-nav" id="desktop-nav"></ul>
+        <button class="menu-button" id="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+      <div class="mobile-menu" id="mobile-menu">
+        <ul class="container" id="mobile-nav"></ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero observe" id="home">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <canvas class="spark-canvas" id="spark-canvas" aria-hidden="true"></canvas>
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <div class="badge">AWS Certified - American Welding Society</div>
+            <h1 class="display-heading hero-title">
+              Liquinda Sesinam<br />
+              <span>Macmens Metwoda</span>
+            </h1>
+            <p class="hero-kicker">Precision Welding & Fabrication Student</p>
+            <p class="hero-intro">
+              A disciplined, safety-first welding craftsman in the making - combining hands-on workshop training with a
+              relentless focus on precision, quality, and continuous learning.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+              <a class="btn outline" href="#experience">View Projects</a>
+              <a class="btn outline" href="#contact">Contact Me</a>
+            </div>
+            <div class="stats" id="stats"></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about">v</a>
+      </section>
+
+      <section class="section section-grid observe" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">About</span>
+            <h2 class="display-heading">A craftsman in the making</h2>
+          </div>
+          <div class="about-layout">
+            <aside class="card profile-card">
+              <div class="portrait">
+                <img
+                  src="/images/ChatGPT Image Jul 19, 2026, 09_52_59 PM.png"
+                  alt="Welder wearing protective gear"
+                />
+                <span>AWS Certified</span>
+              </div>
+              <ul class="profile-facts">
+                <li>Design and Technology Institute (DTI)</li>
+                <li>Precision Welding & Fabrication</li>
+                <li>Structural fabrication & inspection career path</li>
+              </ul>
+            </aside>
+            <div class="about-copy">
+              <p>
+                I'm a Precision Welding and Fabrication student at the <strong>Design and Technology Institute</strong>,
+                training to become a disciplined, safety-first welding professional. My work combines hands-on workshop
+                practice with a deep respect for metallurgy, tolerances, and the standards that make a weld not just hold
+                but last.
+              </p>
+              <p>
+                From striking my first arc to interpreting complex welding symbols on engineering drawings, I've built a
+                foundation across GMAW, SMAW, thermal cutting, and inspection. I'm certified by the
+                <strong>American Welding Society</strong> and continuously sharpening my craft.
+              </p>
+              <p>
+                I believe great fabrication is built on three things: <span>skill</span>, <span>safety</span>, and
+                <span>discipline</span>.
+              </p>
+              <div class="timeline-wrap">
+                <h3>Career Timeline</h3>
+                <ol class="timeline" id="timeline"></ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section observe" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Technical Skills</span>
+            <h2 class="display-heading">Processes I've mastered</h2>
+            <p>A practical toolkit built across major welding and fabrication processes.</p>
+          </div>
+          <div class="card-grid skills-grid" id="technical-skills"></div>
+        </div>
+      </section>
+
+      <section class="section section-grid observe" id="safety">
+        <div class="container">
+          <div class="split-heading">
+            <div>
+              <span class="eyebrow">Occupational Health & Safety</span>
+              <h2 class="display-heading">Safety is the first weld</h2>
+            </div>
+          </div>
+          <div class="card-grid safety-grid" id="occupational-safety"></div>
+
+          <div class="split-heading lower">
+            <div>
+              <span class="eyebrow">Workshop Safety</span>
+              <h2 class="display-heading">A disciplined workshop floor</h2>
+            </div>
+          </div>
+          <div class="card-grid safety-grid" id="workshop-safety"></div>
+        </div>
+      </section>
+
+      <section class="section observe" id="experience">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Practical Experience</span>
+            <h2 class="display-heading">Built at the bench</h2>
+            <p>Real workshop projects that translate classroom theory into sound, inspectable welds and fabrications.</p>
+          </div>
+          <div class="card-grid project-grid" id="projects"></div>
+          <div class="video-showcase">
+            <video controls>
+              <source src="/images/work-vid.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <p>Workshop in action - watch the process behind the craft</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-grid observe" id="certifications">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Certifications</span>
+            <h2 class="display-heading">Credentials earned</h2>
+          </div>
+          <div class="card-grid cert-grid" id="certifications-grid"></div>
+
+          <div class="section-heading compact">
+            <span class="eyebrow">Professional Skills</span>
+            <h3 class="display-heading">Beyond the weld</h3>
+          </div>
+          <div class="professional-grid" id="professional-skills"></div>
+
+          <div class="career-panel">
+            <div>
+              <span class="eyebrow">Career Objectives</span>
+              <h3 class="display-heading">Forging a future in fabrication</h3>
+              <p>
+                To grow into a senior fabrication and welding professional - contributing to structural and industrial
+                projects where safety, precision, and quality are non-negotiable.
+              </p>
+            </div>
+            <ul>
+              <li>Structural steel fabrication</li>
+              <li>Welding inspection & QA</li>
+              <li>Continuous AWS advancement</li>
+              <li>Mentorship & training</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section observe" id="gallery">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Gallery</span>
+            <h2 class="display-heading">Sparks, steel & craftsmanship</h2>
+            <p>A visual tour of welding, grinding, fabrication, inspection, and the tools of the trade.</p>
+          </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-grid observe" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Contact</span>
+            <h2 class="display-heading">Let's build something</h2>
+            <p>Open to opportunities, collaborations, and conversations about welding and fabrication.</p>
+          </div>
+          <div class="contact-layout">
+            <div>
+              <div class="contact-grid" id="contact-grid"></div>
+              <a class="btn primary full" href="resume.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+              <div class="map-panel">
+                <span>Accra, Ghana</span>
+                <small>Map placeholder</small>
+              </div>
+            </div>
+            <form class="card contact-form" id="contact-form">
+              <div class="form-row">
+                <label>Name <input required name="name" placeholder="Your name" /></label>
+                <label>Email <input required name="email" type="email" placeholder="you@email.com" /></label>
+              </div>
+              <label>Message <textarea required name="message" rows="6" placeholder="Tell me about your project or opportunity..."></textarea></label>
+              <button class="btn primary full" type="submit" id="send-button">Send Message</button>
+              <p class="form-note" id="form-note" hidden>Thanks for reaching out - I'll get back to you shortly.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#home">
+            <span class="brand-mark" aria-hidden="true">LM</span>
+            <span>L.<span>M</span>. Metwoda</span>
+          </a>
+          <p>Precision Welding & Fabrication Student - Design and Technology Institute (DTI).</p>
+        </div>
+        <div>
+          <h4>Quick Navigation</h4>
+          <ul id="footer-nav"></ul>
+        </div>
+        <div>
+          <h4>Location</h4>
+          <p>Accra, Ghana</p>
+          <p>liquinda.metwoda@dti.edu.gh</p>
+          <p>+233 50 123 4567</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p id="copyright"></p>
+        <p>Built with <span>Precision.</span></p>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close">x</button>
+      <button class="lightbox-prev" type="button" aria-label="Previous image">&lt;</button>
+      <figure>
+        <img alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button class="lightbox-next" type="button" aria-label="Next image">&gt;</button>
+    </div>
+
+    <script type="module" src="/src/script.js"></script>
+  </body>
+</html>
