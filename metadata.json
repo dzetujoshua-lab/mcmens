@@ -1,0 +1,6 @@
+{
+  "name": "LM Metwoda - Precision Welding & Fabrication",
+  "description": "Portfolio of Liquinda Sesinam Macmens Metwoda featuring AWS precision welding projects, an interactive welding theory & safety quiz with subtle workshop audio feedback and global high scores leaderboard, interactive industrial location map, and dark/light mode toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
